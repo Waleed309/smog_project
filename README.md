@@ -1,3 +1,4 @@
+🔗 **Live Interactive App:** [Launch Smart City Smog & Safe Route System](https://smogproject-6cxzt8g4rny9vbke6dcyxd.streamlit.app/)
 # 🌫️ Smart City Smog Early Warning & Safe Route System
 
 An AI-powered environmental intelligence and commuter route planning web application built with **Python, Streamlit, SQLite, Scikit-Learn, and Folium**. It monitors real-time air quality, forecasts **7-day day-wise PM2.5 smog levels**, and recommends the safest, lowest-smog/fog travel routes from Multan's outskirts (e.g., Muzaffargarh, Sher Shah, Bahawalpur Bypass) into city hubs like **NFC-IET Multan**.
